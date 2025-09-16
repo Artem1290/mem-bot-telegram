@@ -2,7 +2,7 @@ import telebot
 import random
 import os
 
-TOKEN = '7507910113:AAHnTMYvMrtJLlW9wVfYTNFdOjv6qYhkk90'
+TOKEN = 'YOUR TOKEN'
 bot = telebot.TeleBot(TOKEN)
 
 UPLOAD_FOLDER = "D:/pythonproject/mems/"
